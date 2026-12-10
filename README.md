@@ -4,10 +4,6 @@ I'm a Computer Science Engineering student who enjoys exploring technology, lear
 
 Welcome to my portfolio repository! This is where I bring together a little about myself, the technologies I'm learning, the projects I'm working on, and my journey as a developer.
 
-## 🌐 Live Portfolio
-
-**[Visit My Portfolio](https://alroy-dev.vercel.app/)**
-
 ## 👨‍💻 About Me
 
 I'm currently pursuing Computer Science Engineering and constantly working on improving my programming and development skills.
