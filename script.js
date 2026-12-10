@@ -1,14 +1,9 @@
-// Mobile Menu
-
 const menuBtn = document.querySelector(".menu-btn");
 const navLinks = document.querySelector(".nav-links");
 
 menuBtn.addEventListener("click", () => {
     navLinks.classList.toggle("active");
 });
-
-
-// Close Mobile Menu
 
 document.querySelectorAll(".nav-links a").forEach(link => {
 
@@ -17,9 +12,6 @@ document.querySelectorAll(".nav-links a").forEach(link => {
     });
 
 });
-
-
-// Typing Animation
 
 const typingElement = document.getElementById("typing");
 
@@ -78,10 +70,9 @@ function typeEffect() {
     setTimeout(typeEffect, deleting ? 50 : 100);
 }
 
-typeEffect();
-
-
-// Back To Top Button
+if (typingElement) {
+    typeEffect();
+}
 
 const backToTop = document.getElementById("backToTop");
 
@@ -103,9 +94,6 @@ backToTop.addEventListener("click", () => {
     });
 
 });
-
-
-// Contact Form
 
 const contactForm = document.getElementById("contactForm");
 
