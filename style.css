@@ -65,7 +65,8 @@ header {
     transition: 0.3s;
 }
 
-.nav-links a:hover {
+.nav-links a:hover,
+.nav-links a.active {
     color: #00bfff;
 }
 
@@ -133,6 +134,9 @@ header {
     color: #081018;
     font-weight: 600;
     transition: 0.3s;
+    border: none;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
 }
 
 .btn:hover {
@@ -176,7 +180,8 @@ header {
 }
 
 section {
-    padding: 100px 0;
+    padding: 120px 0 100px;
+    min-height: 80vh;
 }
 
 .section-title {
@@ -209,7 +214,7 @@ section {
 
 .about-text p {
     color: #b8bec9;
-    margin-bottom: 15px;
+    margin-bottom: 20px;
     font-size: 16px;
 }
 
@@ -305,6 +310,24 @@ section {
     font-size: 12px;
 }
 
+.project-btn {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 10px 20px;
+    background: #00bfff;
+    color: #081018;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.project-btn:hover {
+    background: #0099cc;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 191, 255, 0.2);
+}
+
 .education-box {
     max-width: 800px;
     margin: auto;
@@ -339,6 +362,13 @@ section {
     padding: 30px;
     border-radius: 12px;
     text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    transition: 0.3s;
+}
+
+.journey-card:hover {
+    transform: translateY(-7px);
+    border-color: #00bfff;
 }
 
 .journey-card h3 {
@@ -367,11 +397,13 @@ section {
     display: flex;
     align-items: center;
     gap: 15px;
+    min-width: 0;
 }
 
 .contact-item i {
     width: 45px;
     height: 45px;
+    flex-shrink: 0;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -382,6 +414,11 @@ section {
 
 .contact-item p {
     color: #b8bec9;
+    overflow-wrap: anywhere;
+}
+
+.contact-item a:hover {
+    color: #00bfff;
 }
 
 .contact-form {
@@ -413,9 +450,7 @@ section {
 }
 
 .contact-form button {
-    border: none;
-    cursor: pointer;
-    font-family: 'Poppins', sans-serif;
+    width: fit-content;
 }
 
 footer {
@@ -540,10 +575,18 @@ footer p {
     }
 
     section {
-        padding: 70px 0;
+        padding: 100px 0 70px;
     }
 
     .section-title h2 {
         font-size: 28px;
+    }
+
+    .home {
+        padding-top: 90px;
+    }
+
+    .home-buttons {
+        flex-wrap: wrap;
     }
 }
